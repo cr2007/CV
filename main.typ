@@ -80,11 +80,10 @@
   column-gutter: 0.5em,
   // align: (left, right),
   [*Languages:*], [Python, Go, Java (Spring Boot), Bash, Typst, SQL, PostgreSQL, JavaScript, PowerShell, HTML, CSS],
-  [*Tools:*], [Git, GitHub, Bitbucket, Claude Code, HyperFrames, Figma, ChatGPT, Docker, GitHub Actions],
-  [*Frameworks:*], [HyperFrames, uv, Bun, Vite, ],
+  [*Tools:*], [Git, GitHub, uv, Bun, Claude Code, HyperFrames, Figma, ChatGPT, Docker, GitHub Actions],
   [*Soft Skills:*], [Communication, Collaboration, Leadership, Problem Solving, Stakeholder Management, Delegation],
   [*Business Skills:*], [Analytical Skills, Organizational Skills, Strategy, Microsoft Excel, MS Office, Research],
-  [*Platforms:*], [Linux, Ubuntu, Windows, Amazon Web Services, AWS S3, Google Cloud Platform, Web],
+  [*Platforms:*], [Linux, Ubuntu, Windows, Atlassian Tools, AWS S3, Google Cloud Platform, Web],
   [*Other Skills:*], [Valid UAE Driving License, Adobe Premiere Pro CC, Video Editing],
 )
 
