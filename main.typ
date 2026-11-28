@@ -92,6 +92,20 @@
 == Projects
 
 #project(
+  name: "OpenDisplay Go SDK",
+  dates: "November 2026",
+  // role: "",
+  url: (
+    "Project Link": "github.com/cr2007/go-opendisplay",
+    "DeepWiki": "deepwiki.com/cr2007/go-opendisplay",
+  ),
+  tech: ("Go", "Bluetooth LE", "Bubble Tea", "E-Paper"),
+  desc: "Built a Go SDK and CLI for OpenDisplay e-paper displays over encrypted Bluetooth LE."
+)
+
+#v(-3pt)
+
+#project(
   name: "AI Chat Prompt URL Maker",
   dates: "January 2026",
   // role: "",
